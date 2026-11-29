@@ -1,5 +1,18 @@
 # Changelog
 
+## 2026-11-28
+Catalogue still 114 tools (0 added, 2 cards revised). Window covered: 27 November (after the 27 November run) to 28 November 2026. This branch builds on update/2026-11-27 (unmerged, itself stacked back to update/2026-11-03), so the pull request carries all twenty-four entries. Pages were read through curl and the GitHub and npm APIs.
+
+### Changed
+- **RGB MoCap (toyxyz, open source)** (Animation): RGB MoCap Connect 0.6.1 Unreal Live Link Win64 bundles (28 November 2026, UE 5.6.1, 5.7.4, 5.8.4) bake a connected take directly to an Unreal Animation Sequence in a chosen Content Browser folder while RGB MoCap is paused, using the MetaHuman, Manny or Quinn target's own Skeleton, and save a synchronized _Face sequence for a MetaHuman with saved Track Face results. Source: https://github.com/toyxyz/toyxyz_RGBMocap/releases/tag/unreal-live-link-win64-v0.6.1. Maker's release notes, single source.
+- **AI Game Developer / Unity-MCP (IvanMurzak, open source)** (Engine): 1.15.0 (28 November 2026, 03:26 UTC) renames the C# execution tool script-execute to csharp-exec (old name kept as a hidden alias) and changes how tool and standalone skills are generated (MCP-Plugin-dotnet 8.26.0); 1.16.0 (28 November, 17:38 UTC) makes RQL the only value layer for Unity types in the Editor and players, retiring the ReflectorNet converters (marked breaking in the commit), and fixes screenshot image blocks and nullable tool parameters. The release-cadence con now reads 1.11.1 to 1.16.0. Efficiency figure unchanged. Sources: https://github.com/IvanMurzak/Unity-MCP/releases/tag/1.15.0 ; https://github.com/IvanMurzak/Unity-MCP/releases/tag/1.16.0 ; https://github.com/IvanMurzak/Unity-MCP/commit/66b4dd2d73c91613fc3bfef95079cc0c8ccf0af7. Vendor release notes, single source.
+
+### Checked, no change
+Genex Desktop (0.2.11 still newest) ; Claude Code (2.1.332 still newest) ; Ludo CLI (npm 0.4.3 still newest) ; meshy-cli (0.8.8) ; Unity-MCP Timeline extension 2.1.8 and 2.1.9 (track the core release) ; CG Channel to 28 Nov (no new AI tool posts beyond those already reviewed) ; WebSearch sweep (Unity AI, Roblox, Aura 1.0 / 15.0 and Nimble Fox results predate the window).
+
+### Watch list (not added or changed)
+RGB MoCap bake-to-sequence independent test ; plus every open item from the 27 November list.
+
 ## 2026-11-27
 Catalogue still 114 tools (0 added, 4 cards revised). Window covered: 26 November (after the 26 November run) to 27 November 2026. This branch builds on update/2026-11-26 (unmerged, itself stacked back to update/2026-11-03), so the pull request carries all twenty-three entries. Pages were read through curl and the GitHub and npm APIs.
 
