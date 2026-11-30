@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-11-30
+Catalogue still 114 tools (0 added, 1 card revised). Window covered: 28 November (after the 28 November run) to 30 November 2026 (this run started on 29 November and finished on 30 November; no 29 November branch exists). This branch builds on update/2026-11-28 (unmerged, itself stacked back to update/2026-11-03), so the pull request carries all twenty-five entries. Pages were read through curl and the GitHub and npm APIs.
+
+### Changed
+- **AI Game Developer / Unity-MCP (IvanMurzak, open source)** (Engine): 1.17.0 (29 November 2026, 11:41 UTC) leaves Unity-MCP's runtime code, its extensions' runtime assemblies and its NuGet DLLs out of player builds unless Include in game builds (Window/AI Game Dev) or the UNITY_MCP_RUNTIME define is set (marked breaking; Roslyn and its dependencies no longer go into players, and existing projects are migrated); fixes compiling on the Unity 7 alpha (7000.0.0a11) and adds CI on it; and makes RQL argument types say how to pass a GameObject or component. The first-party extensions moved to 2.1.10 with it. The what text now says the in-game runtime is opt-in, and the release-cadence con reads 1.11.1 to 1.17.0. Efficiency figure unchanged. Sources: https://github.com/IvanMurzak/Unity-MCP/releases/tag/1.17.0 ; https://github.com/IvanMurzak/Unity-MCP/pull/1217 ; https://github.com/IvanMurzak/Unity-MCP/pull/1221. Vendor release notes, single source.
+
+### Checked, no change
+Genex Desktop (0.2.11 still newest) ; RGB MoCap (0.6.1 still newest) ; Claude Code (2.1.332 still newest) ; Ludo CLI (npm 0.4.3 still newest) ; meshy-cli (0.8.8) ; CG Channel to 30 Nov (KIRI Engine 4.4, a sponsored post by the maker dated 27 November, adds 360-degree video to Gaussian splat plus matching mesh for Pro users; a scanning app outside the catalogue's generative scope with vendor-only sourcing, so not added; the RenderHub game-character post is a stock-asset marketplace feature) ; WebSearch sweep (Unity AI, Roblox, Aura 1.0, Jabali and Nimble Fox results predate the window).
+
+### Watch list (not added or changed)
+KIRI Engine 3DGS-to-mesh for game levels (independent test) ; Unity-MCP on Unity 7 beyond CI ; plus every open item from the 28 November list.
+
 ## 2026-11-28
 Catalogue still 114 tools (0 added, 2 cards revised). Window covered: 27 November (after the 27 November run) to 28 November 2026. This branch builds on update/2026-11-27 (unmerged, itself stacked back to update/2026-11-03), so the pull request carries all twenty-four entries. Pages were read through curl and the GitHub and npm APIs.
 
