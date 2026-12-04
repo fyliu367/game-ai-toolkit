@@ -1,5 +1,18 @@
 # Changelog
 
+## 2026-12-04
+Catalogue now 117 tools (2 added, 0 cards revised). Window covered: 1 December (after the 1 December run) to 4 December 2026; no 2 or 3 December branch exists. This branch builds on update/2026-12-01 (unmerged, itself stacked back to update/2026-11-03), so the pull request carries all twenty-seven entries. Pages were read through curl and the GitHub and npm APIs.
+
+### Added
+- **iClone Voice Performer (iClone 8.77)** (Animation): facial animation from a script or voice recording inside iClone, built on NVIDIA Audio2Face, with integrated ElevenLabs text-to-speech, emotion tags and mid-line emotion shifts, 12 performance profiles, idle behaviour, real-time preview sliders, and FBX/USD export to Unreal, Blender or Maya. Free update; applying animation and generating speech cost Reallusion AI Points (AI Cloud plans from $9.99 a month). Sources: https://magazine.reallusion.com/2026/12/01/voice-performer-launch-expressive-audio-to-animation-in-iclone/ (vendor announcement, 1 December 2026) ; https://www.reallusion.com/iclone/update.html (v8.77, release date 2026-12-01) ; https://ai.reallusion.com/plans.html ; independent: https://www.cgchannel.com/2026/12/reallusion-releases-iclone-8-77-with-voice-performer-facial-animation/ (3 December 2026; source of the pricing summary). No efficiency figure published.
+- **Google Pillowfort (Labs experiment)** (Engine): Google Labs web canvas, built with the Gemini 4 model family, for building, playtesting, sharing and remixing 2D and 3D browser games; edit by drawing on the paused game as well as chat; export the full project as a ZIP; publish to Playground announced as coming. Free preview with usage limits, adults in seven countries, waitlist elsewhere. Sources: https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/ (vendor announcement, 3 December 2026) ; https://labs.google/pillowfort (FAQ: countries, usage limits, project download) ; independent: https://www.unite.ai/google-announces-pillowfort-for-ai-assisted-game-creation/ (3 December 2026, citing The Verge's report). Card text is the vendor description; a reported promotional period without limits until 14 December was single-source and left out. No efficiency figure published.
+
+### Checked, no change
+Unity-MCP 2.0.1 (2 December: an RQL test fix for empty lists of excluded types; extensions 2.1.12) ; Genex Desktop (0.2.12 still newest) ; RGB MoCap (0.6.1 still newest) ; Ludo CLI (npm 0.4.3 still newest) ; Claude Code 2.1.335 to 2.1.337 (claude mcp add --web, plugin install from git, mod and Enterprise Admin Console additions; nothing that changes the card) ; RTXNTC, Streamline, XeSS and FSR SDK (no new releases) ; CG Channel to 3 Dec (iClone 8.77 taken; V-Ray 7.5 for Blender, Flo Dynamics and VFX breakdowns judged outside the catalogue's game-AI scope).
+
+### Watch list (not added or changed)
+Pillowfort independent hands-on (complex mechanics, export quality) and Publish to Playground ; Unity Spark closed beta on Playground (mentioned in Google's post; not yet checked) ; Voice Performer quality test and per-task point costs ; iClone 8.77 Texture Brush (not AI per CG Channel) ; plus every open item from the 1 December list.
+
 ## 2026-12-01
 Catalogue now 115 tools (1 added, 2 cards revised). Window covered: 30 November (after the 29–30 November run) to 1 December 2026, plus Maxon Plus (announced 23 November), which earlier runs missed; CG Channel's Cinema 4D 2027.1 and ZBrush 2027.1 posts (29 November) surfaced it. This branch builds on update/2026-11-30 (unmerged, itself stacked back to update/2026-11-03), so the pull request carries all twenty-six entries. Pages were read through curl and the GitHub and npm APIs.
 
