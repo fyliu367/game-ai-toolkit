@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-12-05
+Catalogue still 117 tools (0 added, 1 card revised). Window covered: 4 December (after the 4 December run) to 5 December 2026. This branch builds on update/2026-12-04 (unmerged, itself stacked back to update/2026-11-03), so the pull request carries all twenty-eight entries. Pages were read through curl and the GitHub and npm APIs.
+
+### Changed
+- **Genex Desktop (open source)** (Engine): 0.2.13 (5 December 2026, 13:08 UTC) lets agents start on Windows PCs where the sandbox's network guard stopped holding (Genex offers Set up and, if that cannot fix it, starts the agents without the guard), keeps Genex's Antigravity sign-in in its own agy folder so using agy in a terminal no longer signs Genex out, retries a failed Antigravity check by itself, keeps the model list across a Codex or Claude Code update, and ships Genex CLI 1.46.6 (21 more Meshy animations selectable again). Efficiency figure unchanged. Sources: https://github.com/genex-games/genex-desktop/releases/tag/v0.2.13 ; https://github.com/genex-games/genex-desktop/pull/924 ; https://github.com/genex-games/genex-desktop/pull/876. Vendor release notes, single source.
+
+### Checked, no change
+Unity-MCP (2.0.1 still newest) ; RGB MoCap (0.6.1 still newest) ; Ludo CLI (npm 0.4.3 still newest) ; Claude Code (2.1.337 still newest) ; CG Channel to 5 Dec (no new posts beyond those reviewed on 4 December apart from TV VFX breakdowns, outside scope) ; WebSearch sweep (Pillowfort coverage, already listed; NVIDIA ACE, Unity AI and NvRTX results predate the window).
+
+### Watch list (not added or changed)
+Genex Windows start without the sandbox network guard (security trade-off; no maker write-up beyond the release notes) ; Genex local-model additions merged after 0.2.13 (PR 929, not yet released) ; plus every open item from the 4 December list.
+
 ## 2026-12-04
 Catalogue now 117 tools (2 added, 0 cards revised). Window covered: 1 December (after the 1 December run) to 4 December 2026; no 2 or 3 December branch exists. This branch builds on update/2026-12-01 (unmerged, itself stacked back to update/2026-11-03), so the pull request carries all twenty-seven entries. Pages were read through curl and the GitHub and npm APIs.
 
