@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-12-08
+Catalogue now 118 tools (1 added, 0 cards revised). Window covered: 5 December (after the 5 December run) to 8 December 2026; the 6 and 7 December runs found nothing and made no branch. This branch builds on update/2026-12-05 (unmerged, itself stacked back to update/2026-11-03), so the pull request carries all twenty-nine entries. Pages were read through curl and the GitHub and npm APIs.
+
+### Added
+- **ML Motion Inbetweener (open source)** (Animation): free Blender and Maya add-on that generates body motion between blocked key poses and bakes it to editable keyframes; a flow-matching transformer trained on 100STYLE and LAFAN1 runs offline via ONNX on NVIDIA, AMD or Intel GPUs; floor-path, body-part weight, effector-pin and Motion Feel style controls; auto-maps Rigify, CloudRig, Mixamo, HumanIK, AdvancedSkeleton and mGear rigs. v1.0.0 Windows bundles for Blender 3.6–5.0 and Maya 2022–2026. Code GPL-3.0; bundled weights CC BY-NC 4.0 (non-commercial). Sources: https://github.com/lopezmauro/ml-Inbetweener/releases/tag/v1.0.0 (maker's release, 6 December 2026, 21:02 UTC) ; https://github.com/lopezmauro/ml-Inbetweener (README: model, rig support, licences) ; independent: https://www.cgchannel.com/2026/12/ml-motion-inbetweener-is-a-free-ai-inbetweener-for-maya-and-blender/ (7 December 2026; source of the "starting point, not final animation" framing). The author's studio employer is not named on the card (personal project). No efficiency figure published.
+
+### Checked, no change
+Unity-MCP (2.0.1 still newest) ; Genex Desktop (0.2.13 still newest) ; RGB MoCap (0.6.1 still newest) ; Ludo CLI (npm 0.4.3 still newest) ; Claude Code 2.1.339 (7 December: account prompts, Code Mode, mod API and fixes; nothing that changes the card) ; CG Channel to 7 Dec (ML Motion Inbetweener taken; the rest already reviewed or VFX breakdowns) ; extended WebSearch sweep (Pillowfort coverage, already listed; Roblox Build, below).
+
+### Watch list (not added or changed)
+Roblox Build US rollout (8 December 2026; https://about.roblox.com/newsroom/2026/12/scaling-build-for-the-us-and-beyond , independent: https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/): prompt-to-game feature in the Roblox mobile app for age-verified players 9+, launched July 2026 elsewhere; judged a player-facing in-platform feature rather than a production pipeline tool, so not added (Roblox newsroom post not read directly) ; ML Motion Inbetweener independent quality test and any commercially licensed weights ; plus every open item from the 5 December list.
+
 ## 2026-12-05
 Catalogue still 117 tools (0 added, 1 card revised). Window covered: 4 December (after the 4 December run) to 5 December 2026. This branch builds on update/2026-12-04 (unmerged, itself stacked back to update/2026-11-03), so the pull request carries all twenty-eight entries. Pages were read through curl and the GitHub and npm APIs.
 
