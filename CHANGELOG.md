@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-12-09
+Catalogue still 118 tools (0 added, 1 card revised). Window covered: 8 December (after the 8 December run) to 9 December 2026. This branch builds on update/2026-12-08 (unmerged, itself stacked back to update/2026-11-03), so the pull request carries all thirty entries. Pages were read through curl, the GitHub, npm and iTunes lookup APIs.
+
+### Changed
+- **Aura (incl. Coplay)** (Engine): Ramen's iPhone app "Aura: Build, Play, Share Games" builds a playable game slice in the cloud from a description (no Unreal or Unity needed), adds in-game tuners, shares slices as browser links, and syncs chats and projects with desktop Aura in Unreal or Unity. Included in every Aura plan at no extra charge; on Aura Pro a Claude Code or Codex subscription covers standard model calls. Android announced as coming. Added the app link, one pro and one con. Efficiency figure unchanged. Sources: https://www.tryaura.dev/mobile/ (vendor page and FAQ, "Now available") ; https://apps.apple.com/app/id6834563216 (App Store listing via the iTunes lookup API: seller TribeVR Inc, first released 3 December 2026, version 1.4.1 on 4 December, free). Launch reported on 9 December by https://agihunt.info/en/e/1a256b97f4f672b29c905e64451 (found via WebSearch; page behind a Cloudflare check, not read directly). Card text is the vendor description only; single source beyond the store listing.
+
+### Checked, no change
+Unity-MCP (2.0.1 still newest) ; Genex Desktop (0.2.13 still newest) ; RGB MoCap (0.6.1 still newest) ; Ludo CLI (npm 0.4.3 still newest) ; ML Motion Inbetweener (1.0.0 still newest) ; Claude Code 2.1.340 (8 December: managed settings, gateway, Code Mode and MCP fixes; nothing that changes the card) ; CG Channel to 9 Dec (RenderMan 28, below; the rest already reviewed or VFX breakdowns) ; extended WebSearch sweep (Roblox Build US coverage, already on watch; Aura iPhone app, taken).
+
+### Watch list (not added or changed)
+Pixar RenderMan 28 (CG Channel, 9 December 2026: https://www.cgchannel.com/2026/12/pixar-releases-renderman-28/): the AI denoiser in RIS and XPU is now GPU-accelerated for interactive use; a film/VFX renderer judged outside the catalogue's game-pipeline scope, like V-Ray and Octane, and Pixar's own notes not read ; Aura iPhone app independent review and Android release ; plus every open item from the 8 December list.
+
 ## 2026-12-08
 Catalogue now 118 tools (1 added, 0 cards revised). Window covered: 5 December (after the 5 December run) to 8 December 2026; the 6 and 7 December runs found nothing and made no branch. This branch builds on update/2026-12-05 (unmerged, itself stacked back to update/2026-11-03), so the pull request carries all twenty-nine entries. Pages were read through curl and the GitHub and npm APIs.
 
