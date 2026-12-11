@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-12-11
+Catalogue still 118 tools (0 added, 1 card revised). Window covered: 10 December (after the 10 December run, which found nothing and made no branch) to 11 December 2026. This branch builds on update/2026-12-09 (unmerged, itself stacked back to update/2026-11-03), so the pull request carries all thirty-one entries. Pages were read through curl and the GitHub and npm APIs.
+
+### Changed
+- **Ludo CLI / Ludo Toolbox** (Engine): 0.4.4 (npm, 11 December 2026, 14:28 UTC) adds ludo audio extend and ludo audio same-style, lyrics on audio transform, and cost estimates for audio priced per second or per 1,000 characters (always an upper bound, so --max-credits and project budgets keep working); Music and Remix cost 2 credits. The embedded offline spec also lists snap-colors on sheet commands, Convert to SVG and spritesheet edits (already served by the live spec). Efficiency figure unchanged. Sources: https://registry.npmjs.org/@ludoai/cli (0.4.4 publish time) ; https://github.com/Ludo-AI/ludo-cli/commit/a8af65b ; https://github.com/Ludo-AI/ludo-cli/commit/2b55ffd ; https://github.com/Ludo-AI/ludo-cli/commit/0a2bea8. Vendor release notes, single source.
+
+### Checked, no change
+Unity-MCP (2.0.1 still newest) ; Genex Desktop (0.2.13 still newest) ; RGB MoCap (0.6.1 still newest) ; ML Motion Inbetweener (1.0.0 still newest) ; Claude Code 2.1.345 (10 December: workflow resume, managed settings, sign-in and telemetry additions; nothing that changes the card) ; CG Channel to 11 Dec (ZibraGDS 1.0, below; Insydium NeXus 2026.1 is a non-AI simulation add-on) ; extended WebSearch sweep (Roblox Build US and Pillowfort coverage, already handled).
+
+### Watch list (not added or changed)
+ZibraGDS 1.0 (Zibra AI; released 4 December 2026 for Unreal 5.3–5.8 and Houdini 20–22, per-seat pricing; https://www.cgchannel.com/2026/12/film-quality-simulation-in-real-time-zibragds-1-0-debuts-at-siggraph-asia/ , a sponsored post written by the vendor): GPU geometry-cache compression for real-time simulation playback in Unreal; the post does not describe any AI or ML method, and no independent source, so not added ; plus every open item from the 9 December list.
+
 ## 2026-12-09
 Catalogue still 118 tools (0 added, 1 card revised). Window covered: 8 December (after the 8 December run) to 9 December 2026. This branch builds on update/2026-12-08 (unmerged, itself stacked back to update/2026-11-03), so the pull request carries all thirty entries. Pages were read through curl, the GitHub, npm and iTunes lookup APIs.
 
