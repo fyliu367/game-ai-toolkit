@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-12-12
+Catalogue still 118 tools (0 added, 1 card revised). Window covered: 11 December (after the 11 December run) to 12 December 2026. This branch builds on update/2026-12-11 (unmerged, itself stacked back to update/2026-11-03), so the pull request carries all thirty-two entries. Pages were read through curl and the GitHub and npm APIs.
+
+### Changed
+- **Genex Desktop (open source)** (Engine): 0.2.14 (11 December 2026, 20:01 UTC, after the 11 December run) stops long chats slowing down until they no longer load, makes Stop end OpenCode, Grok Build and Pi themselves on macOS and Linux, makes Raise context give Ollama models 32K, adds Qwen 4 35B (Macs with 64 GB or more), Flint 1.1 and Nemotron 3.5 Bolt as local models, and explains Windows refusals during setup (Genex CLI 1.46.7). 0.2.15 (12 December 2026, 15:17 UTC) moves new chats to Codex's or Claude Code's newest default model (such as GPT-6.3, which needs Codex 0.177.1 or newer) while keeping a model picked on purpose, and has Settings offer Install or Update for a newer Codex. Efficiency figure unchanged. Sources: https://github.com/genex-games/genex-desktop/releases/tag/v0.2.14 ; https://github.com/genex-games/genex-desktop/releases/tag/v0.2.15 ; https://github.com/genex-games/genex-desktop/pull/929 ; https://github.com/genex-games/genex-desktop/pull/934 ; https://github.com/genex-games/genex-desktop/pull/949. Vendor release notes, single source.
+
+### Checked, no change
+Unity-MCP (2.0.1 still newest) ; RGB MoCap (0.6.1 still newest) ; ML Motion Inbetweener (1.0.0 still newest) ; Ludo CLI (npm 0.4.4 still newest) ; Claude Code 2.1.346 (11 December; nothing that changes the card) ; CG Channel to 12 Dec (new posts are a ZBrush fur tutorial and VFX breakdowns, outside scope) ; extended WebSearch sweep (Roblox Build US and Pillowfort coverage, already handled).
+
+### Watch list (not added or changed)
+Every open item from the 11 December list.
+
 ## 2026-12-11
 Catalogue still 118 tools (0 added, 1 card revised). Window covered: 10 December (after the 10 December run, which found nothing and made no branch) to 11 December 2026. This branch builds on update/2026-12-09 (unmerged, itself stacked back to update/2026-11-03), so the pull request carries all thirty-one entries. Pages were read through curl and the GitHub and npm APIs.
 
