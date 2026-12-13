@@ -1,5 +1,18 @@
 # Changelog
 
+## 2026-12-13
+Catalogue still 118 tools (0 added, 2 cards revised). Window covered: 12 December (after the 12 December run) to 13 December 2026, plus meshy-cli 1.0 to 1.1.1 (9 to 11 December), which earlier runs missed. This branch builds on update/2026-12-12 (unmerged, itself stacked back to update/2026-11-03), so the pull request carries all thirty-three entries. Pages were read through curl and the GitHub and npm APIs.
+
+### Changed
+- **Meshy 7.1 / 7** (3D): meshy-cli 1.0 (9 December 2026, npm latest) is a Go rewrite on Meshy API v2: native binaries for macOS, Linux and Windows, commands generated from the published API v2 reference (new parameters work without a CLI release), one tasks command for every task type; commands changed, so 0.8 scripts and agent skills need rewriting (logins carry over). Meshy's v1 endpoints that have a v2 version stop on 15 March 2027, and 0.8 with them. 1.0.1 (10 December) is a Go security rebuild; 1.1.1 (11 December) carries a meshy-cli agent skill and installs it with Meshy's 3D skills into local coding agents. Added one con (migration deadline). Efficiency figure unchanged. Sources: https://github.com/meshy-dev/meshy-cli/releases/tag/v1.0.0 ; https://github.com/meshy-dev/meshy-cli/releases/tag/v1.0.1 ; https://github.com/meshy-dev/meshy-cli/releases/tag/v1.1.1 ; https://github.com/meshy-dev/meshy-cli/blob/main/docs/upgrading.md ; https://docs.meshy.ai/en/api/migrate-to-v2 (cited by the release) ; https://registry.npmjs.org/meshy-cli (publish times). Vendor release notes, single source.
+- **Summer Engine** (Engine): summer-engine 4.10.0 (13 December 2026, 02:58 UTC) lets outside MCP sessions generate assets with the editor closed, returns the job or batch ID when polling or downloading fails so work can resume, and makes measurement, raycasts and surface snapping read GridMap cells, baked meshes, MultiMesh instances and CSG solids. Efficiency figure unchanged. Sources: https://github.com/SummerEngine/summer/releases/tag/v4.10.0 ; https://registry.npmjs.org/summer-engine. Vendor release notes, single source.
+
+### Checked, no change
+Unity-MCP (2.0.1 still newest) ; Genex Desktop (0.2.15 still newest) ; RGB MoCap (0.6.1) ; ML Motion Inbetweener (1.0.0) ; Ludo CLI (npm 0.4.4) ; Aura Autopilot (21 Nov build) ; ANR (FG-V.B20) ; Claude Code (2.1.346 still newest) ; CG Channel to 13 Dec (no new posts since 12 December) ; extended WebSearch sweep (Roblox Build US and Pillowfort coverage only, already handled).
+
+### Watch list (not added or changed)
+meshy-cli 1.x independent hands-on ; plus every open item from the 12 December list.
+
 ## 2026-12-12
 Catalogue still 118 tools (0 added, 1 card revised). Window covered: 11 December (after the 11 December run) to 12 December 2026. This branch builds on update/2026-12-11 (unmerged, itself stacked back to update/2026-11-03), so the pull request carries all thirty-two entries. Pages were read through curl and the GitHub and npm APIs.
 
