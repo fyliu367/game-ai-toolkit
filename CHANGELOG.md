@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-12-14
+Catalogue still 118 tools (0 added, 1 card revised). Window covered: 13 December (after the 13 December run) to 14 December 2026. This branch builds on update/2026-12-13 (unmerged, itself stacked back to update/2026-11-03), so the pull request carries all thirty-four entries. Pages were read through curl and the GitHub and npm APIs.
+
+### Changed
+- **Ludo CLI / Ludo Toolbox** (Engine): 0.4.5 (npm, 14 December 2026, 15:35 UTC) adds ludo image decompose-layers (1 credit per call), which splits an image into full-size transparent layers: in rigging mode one per body part with parent, pivot and tip for a 2D rig plus a Spine 4.2 export; in scene mode foreground objects, text, buttons, midground and background. The CLI now also writes a layered Photoshop PSD next to the layers zip, and the free offline toolbox gains ludo toolbox image psd to stack any layer images into one PSD. Ludo's own API description says results vary from run to run and almost-hidden limbs are not completed (noted on the card). Efficiency figure unchanged. Sources: https://registry.npmjs.org/@ludoai/cli (0.4.5 publish time) ; https://github.com/Ludo-AI/ludo-cli/commit/e385dcf (spec, README and agent skill changes) ; https://github.com/Ludo-AI/ludo-cli/commit/6f407e0 (release). Vendor release notes, single source.
+
+### Checked, no change
+Unity-MCP (2.0.1 still newest) ; Genex Desktop (0.2.15 still newest) ; RGB MoCap (0.6.1 still the newest release; a 12 December commit adds facial expression preview and PMX facial morph export but is not released yet, so held) ; ML Motion Inbetweener (1.0.0) ; Summer Engine (4.10.0) ; meshy-cli (1.1.1) ; Aura Autopilot (14 December commits only relabel the model list; no new release) ; ANR (FG-V.B20) ; Claude Code (2.1.346 still newest) ; CG Channel to 14 Dec (Substance 3D Sampler 6.1 adds a Performance mode, Unreal Engine 5 export preset and HP Z Captis options but no AI change, so the Sampler card stands; Substance 3D Designer 16.1 and Redshift 2027.1 have no AI features in scope) ; extended WebSearch sweep (Pillowfort and Roblox Build US coverage only, already handled).
+
+### Watch list (not added or changed)
+RGB MoCap facial expression export (await release) ; Ludo decompose-layers independent hands-on ; plus every open item from the 13 December list.
+
 ## 2026-12-13
 Catalogue still 118 tools (0 added, 2 cards revised). Window covered: 12 December (after the 12 December run) to 13 December 2026, plus meshy-cli 1.0 to 1.1.1 (9 to 11 December), which earlier runs missed. This branch builds on update/2026-12-12 (unmerged, itself stacked back to update/2026-11-03), so the pull request carries all thirty-three entries. Pages were read through curl and the GitHub and npm APIs.
 
