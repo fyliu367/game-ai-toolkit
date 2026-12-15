@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-12-15
+Catalogue still 118 tools (0 added, 1 card revised). Window covered: 14 December (after the 14 December run) to 15 December 2026. This branch builds on update/2026-12-14 (unmerged, itself stacked back to update/2026-11-03), so the pull request carries all thirty-five entries. Pages were read through curl and the GitHub and npm APIs.
+
+### Changed
+- **AI Game Developer / Unity-MCP** (Engine): 2.1.0 (15 December 2026, 03:41 UTC) is tested against Unity 6.7 LTS (6000.7.0f1), makes the unity-mcp-cli tools command show each tool's MCP behaviour hints (also on the cloud path), answers a call to a tool removed in 1.0.0 with what to use instead, logs a failed agent tool call as a Warning rather than an Error in the Unity Console, and moves to McpPlugin 9.1.0. Release cadence con updated to 2.1.0. Efficiency figure unchanged. Sources: https://github.com/IvanMurzak/Unity-MCP/releases/tag/2.1.0 ; https://github.com/IvanMurzak/Unity-MCP/compare/2.0.1...2.1.0. Vendor release notes, single source.
+
+### Checked, no change
+Genex Desktop (0.2.15 still newest) ; RGB MoCap (0.6.1 still the newest release; facial expression commit still unreleased) ; ML Motion Inbetweener (1.0.0) ; Summer Engine (4.10.0) ; meshy-cli (1.1.1) ; Ludo CLI (npm 0.4.5) ; Aura Autopilot (14 December staging merge only; no new release) ; ANR (FG-V.B20) ; Claude Code 2.1.347 (14 December: eval-builder, auto-mode allow prompt, managed sign-in; nothing that changes the card) ; CG Channel to 15 Dec (no new posts since 14 December) ; extended WebSearch sweep (Roblox Build US and Pillowfort coverage only, already handled).
+
+### Watch list (not added or changed)
+Every open item from the 14 December list.
+
 ## 2026-12-14
 Catalogue still 118 tools (0 added, 1 card revised). Window covered: 13 December (after the 13 December run) to 14 December 2026. This branch builds on update/2026-12-13 (unmerged, itself stacked back to update/2026-11-03), so the pull request carries all thirty-four entries. Pages were read through curl and the GitHub and npm APIs.
 
