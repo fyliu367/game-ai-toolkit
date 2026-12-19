@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-12-19
+Catalogue still 119 tools (0 added, 1 card revised). Window covered: 18 December (after the 18 December run) to 19 December 2026. This branch builds on update/2026-12-18 (unmerged, itself stacked back to update/2026-11-03), so the pull request carries all thirty-eight entries. Pages were read through curl, Epic's forum JSON and the GitHub and npm APIs.
+
+### Changed
+- **Aura Autopilot (open source)** (QA): build 1.0.0-0a8a6a3 (19 December 2026, 00:08 UTC), the first release since 21 November, records every player in a multiplayer run rather than only player 1, reads and steps every player in one game frame, compares host and client worlds in the same frame (lag or desync), checks a finished episode's facts against the request before playing again, turns the code-research agent on by default, and adds a Model dropdown and an Instructions for Autopilot box to the Unreal, Unity, Godot and Roblox plugins; the final fix restores the Unreal 5.4 to 5.7 build. Ramen says most of the multiplayer work answers a design partner's 20 November feedback. Efficiency figure unchanged. Sources: https://github.com/ramenvr/autopilot/releases/tag/v1.0.0-0a8a6a3 ; https://github.com/ramenvr/autopilot/pull/87 ; https://github.com/ramenvr/autopilot/pull/88 ; https://github.com/ramenvr/autopilot/pull/107. Vendor release notes, single source.
+
+### Checked, no change
+Genex Desktop (0.2.16 still newest) ; Unity-MCP (2.1.0) ; ML Motion Inbetweener (1.0.1) ; meshy-cli (1.2.0, covered 18 December) ; Summer Engine (4.10.0) ; RGB MoCap (0.6.1) ; Ludo CLI (npm 0.4.5; 0.4.7 still not on npm, held) ; ANR (FG-V.B20) ; Claude Code 2.1.353 (18 December: MCP server skills generally available and terminal UI changes; nothing that changes the card) ; Epic forum (marketplace listings only) ; CG Channel to 19 Dec (no new posts since 17 December) ; extended WebSearch sweep (Pillowfort and Roblox Build coverage only, already handled).
+
+### Watch list (not added or changed)
+Aura Autopilot multiplayer features independent hands-on ; plus every open item from the 18 December list.
+
 ## 2026-12-18
 Catalogue now 119 tools (1 added, 2 cards revised). Window covered: 17 December (after the 17 December run) to 18 December 2026, plus Talos Engine (announced 15 December 2026, 17:19 UTC), which the 16 and 17 December runs missed. This branch builds on update/2026-12-17 (unmerged, itself stacked back to update/2026-11-03), so the pull request carries all thirty-seven entries. Pages were read through curl, Epic's forum JSON and the GitHub and npm APIs.
 
