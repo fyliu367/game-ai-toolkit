@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-12-21
+Catalogue still 119 tools (0 added, 1 card revised). Window covered: 20 December (after the 20 December run) to 21 December 2026. This branch builds on update/2026-12-20 (unmerged, itself stacked back to update/2026-11-03), so the pull request carries all forty entries. Pages were read through curl, Epic's forum JSON and the GitHub and npm APIs.
+
+### Changed
+- **Ludo CLI / Ludo Toolbox** (Engine): 0.4.8 reached npm on 21 December 2026 (15:49 UTC), the first published release since 0.4.5; 0.4.6 and 0.4.7 were cut but never published, so 0.4.8 carries them. It adds `ludo video extend`, `ludo video create-from-audio` and `ludo video remove-background` (API operations live from 18 December), prices video upscale at 0.5 credits per second, makes `ludo sprite generate-pose` take the new pose as a written `--prompt` (`--pose` and `--description` removed), drops `--camera-elevation` from `ludo sprite rotate`, and defaults login, signup and topup to `--no-wait` when run by a coding agent. Efficiency figure unchanged. Sources: https://registry.npmjs.org/@ludoai/cli (time field) ; https://github.com/Ludo-AI/ludo-cli/commit/34c16f307a95b2f01b0bee2157a299c463a1b23d ; https://github.com/Ludo-AI/ludo-cli/commit/c609d437 ; https://github.com/Ludo-AI/ludo-cli/commit/c4f7e7da ; https://github.com/Ludo-AI/ludo-cli/commit/36673474. Vendor commit notes, single source.
+
+### Checked, no change
+Unity-MCP (2.1.1 still newest; timeline and tilemap extension packages 2.1.14 on 20 December are version bumps) ; Genex Desktop (0.2.16) ; ML Motion Inbetweener (1.0.1) ; meshy-cli (1.2.0) ; Summer Engine (4.10.0) ; RGB MoCap (0.6.1) ; Aura Autopilot (0a8a6a3) ; Claude Code (2.1.353) ; Epic forum (tutorials and one MCP bug report only) ; CG Channel to 21 Dec (tyFlow 2.5 adds a destruction engine, no new AI features) ; extended WebSearch on game audio and voice (no qualifying December launch; VibeVoice already listed, Gemini 4 Live is a general model).
+
+### Watch list (not added or changed)
+Every open item from the 20 December list.
+
 ## 2026-12-20
 Catalogue still 119 tools (0 added, 2 cards revised). Window covered: 19 December (after the 19 December run) to 20 December 2026, plus two 3D model releases that earlier runs missed: Tencent Hy3D 3.6 (27 to 30 November 2026) and Hi3D AI V3.0 Flash (9 December 2026), both found by an extended WebSearch sweep. This branch builds on update/2026-12-19 (unmerged, itself stacked back to update/2026-11-03), so the pull request carries all thirty-nine entries. Pages were read through curl, Epic's forum JSON and the GitHub and npm APIs.
 
