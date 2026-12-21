@@ -366,14 +366,14 @@ p{margin:0}
   </article></div></section>
 <section class="static-tab" id="static-3d"><h2>3D Modeling</h2><p class="intro">Image- and text-to-3D generators for blockouts, high-poly starting points and prop variations. Close to production for props and simple characters. Not ready for hero, modular or multi-material assets.</p><p><strong>Typical gain:</strong> 10–15% (faster prop production overall (studio-reported); blockout steps gain more)</p><p><strong>Where AI fits best:</strong> Blockouts from 2D concepts, high-poly hypotheses, prop and character variations, filling angles missing from concept art.</p><p><strong>Integration notes:</strong> Generate in Hunyuan3D, Tripo or Rodin, then retopologize, UV and texture. Check scale, pivots, LODs and collision in-engine. Tripo and TRELLIS can run locally for work under NDA.</p><div class="cards"><article class="card">
     <div class="card-top">
-      <div class="card-title"><h3>Hunyuan3D 3.0 / 3.1</h3><span class="vendor">Tencent</span></div>
+      <div class="card-title"><h3>Hunyuan3D 3.0 / 3.1 / Hy3D 3.6</h3><span class="vendor">Tencent</span></div>
       <div class="links"><a href="https://3d.hunyuan.tencent.com" target="_blank" rel="noopener">Hunyuan 3D ↗</a></div>
       <div class="deploy"><span class="dep">Cloud</span><span class="dep">API</span></div>
     </div>
-    <p class="what">Generates textured meshes from a photo, up to 8 views, or a sketch, with PBR materials and polygon counts up to 1.5M faces. Version 2.1 is open-weight.</p>
+    <p class="what">Generates textured meshes from a photo, up to 8 views, or a sketch, with PBR materials and polygon counts up to 1.5M faces. Hy3D 3.6 (late November 2026; Tencent now brands the family Hy3D) targets high-poly assets for retopology and baking, with cleaner surfaces, clearer part boundaries, finer facial and clothing detail and PBR textures for skin, fabric, metal, wood and leather. It is offered through the Tencent Cloud TokenHub API, the Hunyuan 3D site (five free generations a day) and Tencent's Miora, LAP and WorkRally platforms. Version 2.1 is open-weight.</p>
     <div class="sw">
-      <div class="pro"><h4>Strengths</h4><ul><li>High geometric detail</li><li>Multi-view input improves accuracy</li><li>Part of Tencent's full Studio pipeline</li></ul></div>
-      <div class="con"><h4>Weaknesses</h4><ul><li>Dense meshes need retopology</li><li>Version 3.x is subscription and cloud</li></ul></div>
+      <div class="pro"><h4>Strengths</h4><ul><li>High geometric detail</li><li>Multi-view input improves accuracy</li><li>Part of Tencent's full Studio pipeline</li><li>In Tencent's own blind evaluation with professional 3D artists, Hy3D 3.6 beat comparable models on geometry, texture quality and usability (vendor claim; no independent test yet)</li></ul></div>
+      <div class="con"><h4>Weaknesses</h4><ul><li>Dense meshes need retopology</li><li>Version 3.x is subscription and cloud; Hy3D 3.6 has no open weights</li></ul></div>
     </div>
     <div class="eff">
       <span class="val">10–15%</span>
@@ -546,7 +546,7 @@ p{margin:0}
       <div class="links"><a href="https://www.hi3d.ai/hi3d-1-0-open-source" target="_blank" rel="noopener">Hi3D ↗</a><a href="https://github.com/hi3d-official/Hi3Dv1.0" target="_blank" rel="noopener">GitHub ↗</a></div>
       <div class="deploy"><span class="dep">Local</span><span class="dep">Open</span><span class="dep">Cloud</span></div>
     </div>
-    <p class="what">Open-weight geometry refiner released 23 October 2026. Takes a coarse mesh plus a reference image of the same object and refines it to 512³, 1024³ or 1536³ detail, exported as GLB. It slots behind any image-to-3D stage rather than replacing it. The paid Hi3D V3.0 stays closed.</p>
+    <p class="what">Open-weight geometry refiner released 23 October 2026. Takes a coarse mesh plus a reference image of the same object and refines it to 512³, 1024³ or 1536³ detail, exported as GLB. It slots behind any image-to-3D stage rather than replacing it. The paid Hi3D V3.0 stays closed; its V3.0 Flash tier (9 December 2026), aimed mainly at 3D printing and quick concept checks, makes a geometry mesh in about 18 seconds on average for as little as about US$0.003 (vendor claims, single source).</p>
     <div class="sw">
       <div class="pro"><h4>Strengths</h4><ul><li>Highest-resolution open geometry refiner so far</li><li>Commercial use allowed under the Hi3D Open License, with a &quot;Powered by Hi3D 1.0&quot; badge</li><li>Code and weights on GitHub and Hugging Face</li></ul></div>
       <div class="con"><h4>Weaknesses</h4><ul><li>Geometry only: no textures, materials or vertex colours</li><li>Needs a coarse mesh as input and a Linux NVIDIA GPU; 1536³ was validated only on a 96 GB H20</li><li>Products over 200k MAU or $1M monthly revenue must apply for a separate licence</li></ul></div>
@@ -2174,10 +2174,10 @@ const TABS = [
   fit:"Blockouts from 2D concepts, high-poly hypotheses, prop and character variations, filling angles missing from concept art.",
   integrate:"Generate in Hunyuan3D, Tripo or Rodin, then retopologize, UV and texture. Check scale, pivots, LODs and collision in-engine. Tripo and TRELLIS can run locally for work under NDA.",
   tools:[
-  {n:"Hunyuan3D 3.0 / 3.1",u:[["Hunyuan 3D", "https://3d.hunyuan.tencent.com"]],v:"Tencent",d:["Cloud","API"],
-   what:"Generates textured meshes from a photo, up to 8 views, or a sketch, with PBR materials and polygon counts up to 1.5M faces. Version 2.1 is open-weight.",
-   pro:["High geometric detail","Multi-view input improves accuracy","Part of Tencent's full Studio pipeline"],
-   con:["Dense meshes need retopology","Version 3.x is subscription and cloud"],
+  {n:"Hunyuan3D 3.0 / 3.1 / Hy3D 3.6",u:[["Hunyuan 3D", "https://3d.hunyuan.tencent.com"]],v:"Tencent",d:["Cloud","API"],
+   what:"Generates textured meshes from a photo, up to 8 views, or a sketch, with PBR materials and polygon counts up to 1.5M faces. Hy3D 3.6 (late November 2026; Tencent now brands the family Hy3D) targets high-poly assets for retopology and baking, with cleaner surfaces, clearer part boundaries, finer facial and clothing detail and PBR textures for skin, fabric, metal, wood and leather. It is offered through the Tencent Cloud TokenHub API, the Hunyuan 3D site (five free generations a day) and Tencent's Miora, LAP and WorkRally platforms. Version 2.1 is open-weight.",
+   pro:["High geometric detail","Multi-view input improves accuracy","Part of Tencent's full Studio pipeline","In Tencent's own blind evaluation with professional 3D artists, Hy3D 3.6 beat comparable models on geometry, texture quality and usability (vendor claim; no independent test yet)"],
+   con:["Dense meshes need retopology","Version 3.x is subscription and cloud; Hy3D 3.6 has no open weights"],
    e:{v:"10–15%",l:"faster prop production in a studio pipeline that used it for blockout and high-poly (stage-level; tool not isolated)",g:"measured",s:"Studio case study"}},
   {n:"Tripo 3D",u:[["Tripo", "https://www.tripo3d.ai"], ["API changelog", "https://developers.tripo3d.com/en/docs/changelog"]],v:"VAST",d:["Cloud","Local","API"],
    what:"Image and text to 3D with controllable quad or triangle topology and built-in auto-rigging. Offers local server deployment. October 2026 added Retopology v3.0 (35 credits for triangles, 40 for quads; v2.0 stays the default) with a free Smart UV pass, a standalone Smart UV endpoint (20 credits, up to 80k triangles) and humanoid Rigging v3.0; November added a usage-history endpoint and FBX export with separate texture files. On 2 November 2026 Tripo launched Agentic Canvas inside Tripo Studio: a node-based workspace where an agent assembles a workflow (generation, texturing, retopology, Smart UV, PBR, segmentation, rigging, export) that you can edit, save and run as a batch over many assets; no pricing or credit cost has been published for it.",
@@ -2230,7 +2230,7 @@ const TABS = [
    con:["Separate paid subscription from $10 / €10 a month in credit packs, not included in Maxon One; credits do not roll over","Texture Generator works only on single polygon objects (CG Channel)","Mostly negative early user response online, per CG Channel","Brand new: no independent hands-on or quality test of the generators yet"],
    e:{v:"—",l:"No published figure yet",g:"none",s:""}},
   {n:"Hi3D V1.0 (open)",u:[["Hi3D", "https://www.hi3d.ai/hi3d-1-0-open-source"], ["GitHub", "https://github.com/hi3d-official/Hi3Dv1.0"]],v:"Hi3D (formerly Sparc3D)",d:["Local","Open","Cloud"],
-   what:"Open-weight geometry refiner released 23 October 2026. Takes a coarse mesh plus a reference image of the same object and refines it to 512³, 1024³ or 1536³ detail, exported as GLB. It slots behind any image-to-3D stage rather than replacing it. The paid Hi3D V3.0 stays closed.",
+   what:"Open-weight geometry refiner released 23 October 2026. Takes a coarse mesh plus a reference image of the same object and refines it to 512³, 1024³ or 1536³ detail, exported as GLB. It slots behind any image-to-3D stage rather than replacing it. The paid Hi3D V3.0 stays closed; its V3.0 Flash tier (9 December 2026), aimed mainly at 3D printing and quick concept checks, makes a geometry mesh in about 18 seconds on average for as little as about US$0.003 (vendor claims, single source).",
    pro:["Highest-resolution open geometry refiner so far","Commercial use allowed under the Hi3D Open License, with a \"Powered by Hi3D 1.0\" badge","Code and weights on GitHub and Hugging Face"],
    con:["Geometry only: no textures, materials or vertex colours","Needs a coarse mesh as input and a Linux NVIDIA GPU; 1536³ was validated only on a 96 GB H20","Products over 200k MAU or $1M monthly revenue must apply for a separate licence"],
    e:{v:"—",l:"No published figure yet",g:"none",s:""}}
