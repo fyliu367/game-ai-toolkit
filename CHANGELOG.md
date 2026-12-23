@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-12-23
+Catalogue still 119 tools (0 added, 1 card revised). Window covered: 22 December (after the 22 December run) to 23 December 2026. This branch builds on update/2026-12-22 (unmerged, itself stacked back to update/2026-11-03), so the pull request carries all forty-two entries. Pages were read through curl, Epic's forum JSON and the GitHub and npm APIs.
+
+### Changed
+- **AI Game Developer / Unity-MCP (IvanMurzak, open source)** (Engine): 2.2.0 (23 December 2026, 13:57 UTC) adds an optional AI Asset Library extension (com.ivanmurzak.unity.mcp.assetlibrary 0.1.0, Unity 6000.0 and later only) for Unity's experimental Asset Library package (0.1.0-exp.1): the agent searches the assets you own and the free Asset Store assets by text or by likeness to a project object, views an asset's preview and imports just that one asset (assets with scripts need allowScripts). The maker states real search, preview and import against Unity's service were not tested. Updated the release-cadence con to 2.2.0. Efficiency figure unchanged. Sources: https://github.com/IvanMurzak/Unity-MCP/releases/tag/2.2.0 ; https://github.com/IvanMurzak/Unity-MCP/pull/1256 ; https://docs.unity.com/en-us/asset-store/asset-library/plugin-introduction. Vendor release notes, single source.
+
+### Checked, no change
+Genex Desktop (0.2.17 still newest) ; Ludo CLI (npm 0.5.0) ; Aura Autopilot (0a8a6a3) ; RGB MoCap (0.6.1) ; meshy-cli (1.2.0) ; Summer Engine (4.10.0) ; Claude Code 2.1.356 and 2.1.357 (22 and 23 December, bug fixes only) ; Epic forum (bug reports and marketplace listings only) ; CG Channel to 23 Dec (no new AI posts) ; extended WebSearch on localization, playtesting and upscalers (only Roblox Build and Pillowfort coverage, already handled).
+
+### Watch list (not added or changed)
+Unity Asset Library package leaving experimental, and a hands-on of Unity-MCP's Asset Library tools ; plus every open item from the 22 December list.
+
 ## 2026-12-22
 Catalogue still 119 tools (0 added, 3 cards revised). Window covered: 21 December (after the 21 December run) to 22 December 2026. This branch builds on update/2026-12-21 (unmerged, itself stacked back to update/2026-11-03), so the pull request carries all forty-one entries. Pages were read through curl, Epic's forum JSON and the GitHub and npm APIs.
 
