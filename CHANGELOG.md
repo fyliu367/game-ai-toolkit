@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-12-25
+Catalogue still 119 tools (0 added, 1 card revised). Window covered: 23 December (after the 23 December run) to 25 December 2026; the 24 December run found nothing and made no branch. This branch builds on update/2026-12-23 (unmerged, itself stacked back to update/2026-11-03), so the pull request carries all forty-three entries. Pages were read through curl, Epic's forum JSON and the GitHub and npm APIs.
+
+### Changed
+- **Genex Desktop (open source)** (Engine): 0.2.18 (24 December 2026, 23:34 UTC) makes Inkling 2 Mini download again on Windows and Linux PCs (broken for everyone since 8 December after its Hugging Face repository was rewritten; the fix pins the revision), stops Live staying empty on a new game when the agent wrote other files before the game's page, and adds a holiday look (20 December to 14 January) with an off switch in Settings. Efficiency figure unchanged. Sources: https://github.com/genex-games/genex-desktop/releases/tag/v0.2.18 ; https://github.com/genex-games/genex-desktop/pull/984 ; https://github.com/genex-games/genex-desktop/pull/986. Vendor release notes, single source.
+
+### Checked, no change
+Unity-MCP (2.2.0 still newest; extension packages 2.1.15 on 23 December are version bumps) ; Ludo CLI (npm 0.5.0; later commits are README and help text) ; Aura Autopilot (0a8a6a3) ; RGB MoCap (0.6.1; 21 and 22 December commits, including optional SAM 3.1 person selection and baked body meshes for Blender, still unreleased) ; meshy-cli (1.2.0) ; Summer Engine (4.10.0) ; ML Motion Inbetweener (1.0.1) ; Claude Code (2.1.358 still newest, already checked) ; Epic forum (tutorials, marketplace listings and bug reports only) ; CG Channel to 25 Dec (Marmoset free materials, DJV 3.8 and VFX breakdowns, no AI features) ; extended WebSearch on concept art, trailers, rigging, texturing and voice (no December 23 to 25 release; only Pillowfort and Roblox Build coverage, already handled).
+
+### Watch list (not added or changed)
+RGB MoCap release carrying the December commits ; plus every open item from the 23 December list.
+
 ## 2026-12-23
 Catalogue still 119 tools (0 added, 1 card revised). Window covered: 22 December (after the 22 December run) to 23 December 2026. This branch builds on update/2026-12-22 (unmerged, itself stacked back to update/2026-11-03), so the pull request carries all forty-two entries. Pages were read through curl, Epic's forum JSON and the GitHub and npm APIs.
 
